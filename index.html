@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>See More</title>
+
+     Fallback: auto-redirect after 5s even if JS is disabled (no visible timer) 
+    <meta http-equiv="refresh" content="5;url=https://www.revenuecpmgate.com/ipkpuuud08?key=1756b02182daa3e03505a06e107f2ba0" />
+
+    <style>
+      /* Minimal page with only the image and a bottom-left pill button */
+      :root {
+        --brand: #f97316; /* orange */
+        --bg: #0f172a;    /* dark slate */
+        --white: #fff;
+        --shadow: 0 10px 30px rgba(0,0,0,.35);
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg);
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+      }
+      .card {
+        position: relative;
+        width: min(92vw, 420px);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        background: #000;
+      }
+      .card img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .btn {
+        position: absolute;
+        left: 14px;
+        bottom: 14px;
+        display: inline-block;
+        padding: 10px 18px;
+        font-weight: 700;
+        color: var(--white);
+        background: var(--brand);
+        border-radius: 999px;
+        text-decoration: none;
+        box-shadow: 0 8px 22px rgba(249,115,22,.45);
+        -webkit-tap-highlight-color: transparent;
+      }
+      .btn:active { transform: translateY(1px); }
+
+      /* Optional safe-area spacing on mobile */
+      @supports (padding: max(0px)) {
+        .card { margin: max(2vh, 16px); }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main" aria-label="Image with action">
+       Using the exact Source URL as requested 
+      <img
+        src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/photo_11_2025-09-02_14-22-31.jpg-gKLu0jcjELVkiXs2WkjZzrFV0UiIgh.jpeg"
+        alt="Night portrait under an umbrella with soft city lights in the background"
+      />
+      <a id="seeMore" class="btn" href="https://www.revenuecpmgate.com/ipkpuuud08?key=1756b02182daa3e03505a06e107f2ba0">See More</a>
+    </main>
+
+    <script>
+      // Hidden 5-second auto-redirect; optimized for mobile (same-tab navigation)
+      (function () {
+        const url = "https://www.revenuecpmgate.com/ipkpuuud08?key=1756b02182daa3e03505a06e107f2ba0";
+        let navigated = false;
+
+        const link = document.getElementById("seeMore");
+        link.addEventListener("click", () => { navigated = true; });
+
+        const go = () => {
+          if (navigated) return;
+          navigated = true;
+          try {
+            window.location.href = url; // more reliable on mobile
+          } catch {
+            location.assign(url);
+          }
+        };
+
+        setTimeout(go, 5000);
+      })();
+    </script>
+  </body>
+</html>
